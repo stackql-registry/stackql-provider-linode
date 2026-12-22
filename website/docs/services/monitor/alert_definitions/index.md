@@ -9,7 +9,7 @@ keywords:
   - infrastructure-as-code
   - configuration-as-data
   - cloud inventory
-description: Query, deploy and manage linode resources using SQL
+description: "Query, deploy and manage the alert_definitions resource in the linode monitor service using SQL"
 custom_edit_url: null
 image: /img/stackql-linode-provider-featured-image.png
 ---

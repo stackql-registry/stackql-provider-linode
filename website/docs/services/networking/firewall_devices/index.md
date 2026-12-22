@@ -9,7 +9,7 @@ keywords:
   - infrastructure-as-code
   - configuration-as-data
   - cloud inventory
-description: Query, deploy and manage linode resources using SQL
+description: "Query, deploy and manage the firewall_devices resource in the linode networking service using SQL"
 custom_edit_url: null
 image: /img/stackql-linode-provider-featured-image.png
 ---
